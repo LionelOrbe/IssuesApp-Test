@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Outfit-Bold.ttf",
+      "sha1": "51d187a2d1a3fd52c4ba95e58fe803043d4c08cb"
+    },
+    {
+      "path": "assets/fonts/Outfit-ExtraBold.ttf",
+      "sha1": "ac2545096fef6b65327012c44d771c5a922cf8a7"
+    },
+    {
+      "path": "assets/fonts/Outfit-Medium.ttf",
+      "sha1": "2c4f714811ae67b6c4e3d15a77567f2c51edfc06"
+    },
+    {
+      "path": "assets/fonts/Outfit-Regular.ttf",
+      "sha1": "56b2828ff9b6c851102b5bf58e3fb118f4869a25"
+    },
+    {
+      "path": "assets/fonts/Outfit-SemiBold.ttf",
+      "sha1": "5036601a9704a99b56910a5061820f80deb667ed"
+    }
+  ]
+}

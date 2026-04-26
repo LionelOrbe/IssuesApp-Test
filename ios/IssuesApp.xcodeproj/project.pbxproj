@@ -12,6 +12,11 @@
 		69AA3723B24E23A9DD599781 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		504BA7F789664E77B3EEB04F /* Outfit-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AEA5109E8C3C42C291852747 /* Outfit-Bold.ttf */; };
+		4F7C3E4530C64A8BAB06FACE /* Outfit-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 738F4AB98ACB4FAAB0D26357 /* Outfit-Regular.ttf */; };
+		A5CC59723C514C10B8C61D5F /* Outfit-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 15C6E64F7BC34FC180EFE2EB /* Outfit-SemiBold.ttf */; };
+		496AC68D1C634689A7A203B7 /* Outfit-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4EE9F59A811749E292247295 /* Outfit-ExtraBold.ttf */; };
+		2323EDF9E00E4ECCA3C223FA /* Outfit-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 07574A50E9404EAFBDECC7B0 /* Outfit-Medium.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -25,6 +30,11 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = IssuesApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = IssuesApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		AEA5109E8C3C42C291852747 /* Outfit-Bold.ttf */ = {isa = PBXFileReference; name = "Outfit-Bold.ttf"; path = "../assets/fonts/Outfit-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		738F4AB98ACB4FAAB0D26357 /* Outfit-Regular.ttf */ = {isa = PBXFileReference; name = "Outfit-Regular.ttf"; path = "../assets/fonts/Outfit-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		15C6E64F7BC34FC180EFE2EB /* Outfit-SemiBold.ttf */ = {isa = PBXFileReference; name = "Outfit-SemiBold.ttf"; path = "../assets/fonts/Outfit-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4EE9F59A811749E292247295 /* Outfit-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Outfit-ExtraBold.ttf"; path = "../assets/fonts/Outfit-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		07574A50E9404EAFBDECC7B0 /* Outfit-Medium.ttf */ = {isa = PBXFileReference; name = "Outfit-Medium.ttf"; path = "../assets/fonts/Outfit-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +85,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				57B9CAEC14124D9EB31DE183 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -97,6 +108,19 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		57B9CAEC14124D9EB31DE183 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				AEA5109E8C3C42C291852747 /* Outfit-Bold.ttf */,
+				738F4AB98ACB4FAAB0D26357 /* Outfit-Regular.ttf */,
+				15C6E64F7BC34FC180EFE2EB /* Outfit-SemiBold.ttf */,
+				4EE9F59A811749E292247295 /* Outfit-ExtraBold.ttf */,
+				07574A50E9404EAFBDECC7B0 /* Outfit-Medium.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -161,6 +185,11 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				69AA3723B24E23A9DD599781 /* PrivacyInfo.xcprivacy in Resources */,
+				504BA7F789664E77B3EEB04F /* Outfit-Bold.ttf in Resources */,
+				4F7C3E4530C64A8BAB06FACE /* Outfit-Regular.ttf in Resources */,
+				A5CC59723C514C10B8C61D5F /* Outfit-SemiBold.ttf in Resources */,
+				496AC68D1C634689A7A203B7 /* Outfit-ExtraBold.ttf in Resources */,
+				2323EDF9E00E4ECCA3C223FA /* Outfit-Medium.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
